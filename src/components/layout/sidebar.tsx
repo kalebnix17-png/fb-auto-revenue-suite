@@ -13,6 +13,7 @@ import {
   Zap,
   Shield,
   ChevronDown,
+  Globe,
 } from "lucide-react";
 import { FacebookIcon } from "@/components/ui/facebook-icon";
 import { cn } from "@/lib/utils";
@@ -28,6 +29,7 @@ const navItems = [
   { href: "/dashboard/ai", label: "AI Content", Icon: Zap },
   { href: "/dashboard/billing", label: "Billing", Icon: CreditCard },
   { href: "/dashboard/settings", label: "Settings", Icon: Settings },
+  { href: "/dashboard/atlas", label: "Atlas", Icon: Globe },
 ];
 
 export function Sidebar() {
